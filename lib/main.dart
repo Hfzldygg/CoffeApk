@@ -1,18 +1,22 @@
 import 'package:flutter/material.dart';
-import 'note_list.dart';
+import 'pages/login_page.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(const BengkelApp());
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class BengkelApp extends StatelessWidget {
+  const BengkelApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: const NoteList(),
+      theme: ThemeData(
+        useMaterial3: true,
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.green),
+      ),
+      home: const LoginPage(),
     );
   }
 }
